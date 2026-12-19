@@ -1,0 +1,24 @@
+# Build output: build.cmd writes Gus.exe into the repo root; it is not committed
+*.exe
+*.pdb
+*.exe.stackdump
+bin/
+obj/
+
+# Compiler / test scratch
+*.log
+__pycache__/
+*.tmp
+
+# Windows junk
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Editors
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.swp
